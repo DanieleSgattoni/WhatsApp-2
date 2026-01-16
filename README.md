@@ -36,9 +36,9 @@ Questo progetto implementa un sistema di messaggistica sicuro e completo compost
 ## 🏗️ Architettura del Sistema
 
 ```
-┌─────────────────┐         Socket TCP          ┌─────────────────┐
+┌─────────────────┐         Socket TCP            ┌─────────────────┐
 │                 │◄─────────────────────────────►│                 │
-│  Flutter Client │      (Crittografia RSA)      │   Dart Server   │
+│  Flutter Client │      (Crittografia RSA)       │   Dart Server   │
 │                 │                               │                 │
 └────────┬────────┘                               └────────┬────────┘
          │                                                 │
